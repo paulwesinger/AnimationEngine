@@ -1,0 +1,4 @@
+#ifndef COREINCLUDE_H
+#define COREINCLUDE_H
+
+#endif // COREINCLUDE_H
